@@ -6,6 +6,9 @@ This project is about cleaning and analyzing cafe sales data using Microsoft Exc
 
 Through this project, I wanted to understand the sales data, explore sales patterns, and find useful insights from the transactions.
 
+## Dashboard Preview
+<img width="3075" height="1763" alt="Caffe_sales_page-0001" src="https://github.com/user-attachments/assets/9e7fcb2b-e645-4362-989d-ba3bf116e9e9" />
+
 ## Dataset
 
 The dataset was obtained from Kaggle:
